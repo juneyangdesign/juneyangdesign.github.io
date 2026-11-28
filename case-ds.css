@@ -81,17 +81,14 @@ body { background: var(--bg); color: var(--ink); }
 }
 .card.quote { border-left: 0; }
 
-/* Media panels. Rule for every case study:
-   - anything inside a device frame (phones, laptops) sits straight on white: the device is the container
-   - flat images (wireframes, before/afters, diagrams, frameless screenshots) get the neutral grey panel */
-.phones { background: none; }
-.video-frame, .feeds__before, .feeds__after, .figure-video, .figure--panel {
+/* Media panels: every image, video and device mockup sits in the same light grey rounded panel */
+.phones { padding: 48px 0; }
+@media (max-width: 720px) { .phones { padding: 32px 0; } }
+.phones, .video-frame, .feeds__before, .feeds__after, .figure-video, .figure--panel {
   background: var(--surface);
   border: 1px solid var(--panel-line);
   border-radius: 16px;
 }
-/* a panel that holds a phone mockup drops its background too */
-:is(.video-frame, .feeds__before, .feeds__after, .figure-video):has(.phone, .phone__frame, .phone__screen) { background: none; border: 0; }
 
 /* Links in body copy */
 .content p a, .overview a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
