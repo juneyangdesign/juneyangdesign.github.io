@@ -228,6 +228,7 @@ body { background: var(--bg); color: var(--ink); }
   .feature__lede { font-size: 17px; }
 }
 
-/* Flat images (wireframes, testing before/afters): white with the same thin border as cards, no grey panel */
-.figure--outlined { border: 1px solid var(--line); background: var(--bg); }
+/* Flat images (wireframes, testing before/afters): a very light grey panel with a soft hairline,
+   so white screens separate from the page without a heavy block of grey */
+.figure--panel { border: 1px solid #e2e2e2; background: #f7f7f7; }
 
