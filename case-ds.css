@@ -228,3 +228,6 @@ body { background: var(--bg); color: var(--ink); }
   .feature__lede { font-size: 17px; }
 }
 
+/* Flat images (wireframes, testing before/afters): white with the same thin border as cards, no grey panel */
+.figure--outlined { border: 1px solid var(--line); background: var(--bg); }
+
