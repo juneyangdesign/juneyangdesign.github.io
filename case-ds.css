@@ -7,7 +7,8 @@
   --black: var(--ink);
   --black-60: #6b6b6b;          /* labels and supporting text (5.3:1 on white) */
   --bg: #fff;
-  --surface: #f4f4f4;            /* media panels: same grey as the panels baked into the figure images */
+  --surface: #f7f7f7;            /* media panels: light grey, matches the grey baked into the figure images */
+  --panel-line: #e2e2e2;         /* soft hairline around grey panels */
   --font-sans: "Figtree", system-ui, sans-serif;
   --font-serif: "Figtree", system-ui, sans-serif;   /* headings move to Figtree */
   --wash: linear-gradient(135deg, #fdf3fb, #f5f2fe 50%, #f1f4fe);
@@ -84,11 +85,13 @@ body { background: var(--bg); color: var(--ink); }
    - anything inside a device frame (phones, laptops) sits straight on white: the device is the container
    - flat images (wireframes, before/afters, diagrams, frameless screenshots) get the neutral grey panel */
 .phones { background: none; }
-.video-frame, .feeds__before, .feeds__after, .figure-video {
+.video-frame, .feeds__before, .feeds__after, .figure-video, .figure--panel {
   background: var(--surface);
+  border: 1px solid var(--panel-line);
+  border-radius: 16px;
 }
 /* a panel that holds a phone mockup drops its background too */
-:is(.video-frame, .feeds__before, .feeds__after, .figure-video):has(.phone, .phone__frame, .phone__screen) { background: none; }
+:is(.video-frame, .feeds__before, .feeds__after, .figure-video):has(.phone, .phone__frame, .phone__screen) { background: none; border: 0; }
 
 /* Links in body copy */
 .content p a, .overview a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -230,5 +233,5 @@ body { background: var(--bg); color: var(--ink); }
 
 /* Flat images (wireframes, testing before/afters): a very light grey panel with a soft hairline,
    so white screens separate from the page without a heavy block of grey */
-.figure--panel { border: 1px solid #e2e2e2; background: #f7f7f7; }
+.figure--panel { border-radius: 16px; }
 
