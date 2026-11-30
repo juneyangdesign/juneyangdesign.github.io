@@ -219,7 +219,7 @@ body { background: var(--bg); color: var(--ink); }
 /* Key features: number · title · one-line summary right under it · titled sub-points */
 .feature__intro { gap: 6px; }
 .feature__intro .subheading { margin-bottom: 0; font-size: 24px; line-height: 1.3; }
-.feature__lede { margin: 0; font-size: 19px; line-height: 1.45; color: var(--ink-2); max-width: 46ch; text-wrap: pretty; }
+.feature__lede { margin: 0; font-size: 19px; line-height: 1.45; color: var(--ink-2); max-width: 46ch; text-wrap: balance; }
 .feature__body { margin-top: 0; gap: 28px; }
 .feature__point { display: flex; flex-direction: column; }
 .feature__point .point__title { margin: 0 0 6px; }
