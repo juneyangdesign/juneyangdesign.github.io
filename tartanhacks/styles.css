@@ -171,6 +171,7 @@ a { color: inherit; text-decoration: none; }
   gap: var(--gutter);
 }
 .cards--3 { grid-template-columns: repeat(3, 1fr); }
+.cards--2 { grid-template-columns: repeat(2, 1fr); }
 /* Problem → solution rows */
 .pairs { display: flex; flex-direction: column; gap: var(--gutter); }
 .pair { column-gap: var(--text-gap); }
@@ -382,7 +383,7 @@ a { color: inherit; text-decoration: none; }
   .section { gap: 80px; }
   .subsection--continue { margin-top: -32px; }
   .section--final > .divider { margin-bottom: -40px; }
-  .row, .cards, .cards--3 { grid-template-columns: 1fr; }
+  .row, .cards, .cards--3, .cards--2 { grid-template-columns: 1fr; }
   .row { gap: var(--gutter); }
   .pair { row-gap: 40px; }
   .ba::after { font-size: 11px; }
