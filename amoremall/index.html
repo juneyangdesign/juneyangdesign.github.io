@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMOREMALL — June Yang</title>
+  <link rel="icon" href="../favicon.ico?v=6" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=6">
+  <link rel="icon" type="image/png" href="../favicon-32.png?v=6">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=5">
+  <meta name="description" content="UI/UX design for a new version of AMOREMALL, AMOREPACIFIC’s official online store. Under NDA while the new version is in development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../ds.css?v=20">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="../case-ds.css?v=46">
+  <style>
+    /* NDA notice: one quiet card under the cover */
+    .nda { max-width: calc(var(--content-width) * 2 / 3); gap: 16px; }
+    .nda .label { color: var(--black-60); }
+  </style>
+  <script>
+    // Scale the 1920px design to the window width, same as the other case studies.
+    (function () {
+      function fit() {
+        var w = window.innerWidth;
+        document.documentElement.style.setProperty('--fit', w >= 1024 ? Math.min(w / 1920, 1) : 1);
+      }
+      fit();
+      window.addEventListener('resize', fit);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="../index.html"><img src="../logo-j.svg?v=3" width="24" height="34" alt="June Yang (home)"></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html" aria-current="true">Work</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="overview" aria-label="Project overview">
+      <div class="overview__details">
+        <p class="overview__label">Details</p>
+        <p>Role: UI/UX Designer<br>
+          Timeline: Summer 2025<br>
+          Company: AMOREPACIFIC</p>
+      </div>
+      <div class="overview__summary">
+        <p class="overview__label">Summary</p>
+        <p>AMOREMALL is AMOREPACIFIC’s official online store, where customers shop the group’s beauty brands, including Sulwhasoo, HERA, innisfree and ETUDE. During my internship at AMOREPACIFIC, I worked as a UI/UX designer on a new version of AMOREMALL.</p>
+      </div>
+    </section>
+
+    <img class="hero" src="images/cover.jpg?v=1" width="1377" height="946"
+      alt="The AMORE MALL wordmark in white on a deep blue background">
+
+    <div class="layout">
+      <div aria-hidden="true"></div>
+      <div class="content">
+        <section class="section section--final" aria-labelledby="nda-title">
+          <p class="divider" role="heading" aria-level="2"><span>Project</span></p>
+          <article class="card nda">
+            <p class="label">Status</p>
+            <h2 class="heading" id="nda-title">This project is under NDA</h2>
+            <p class="body">A new version of AMOREMALL is currently in development, so I can’t share the designs or process publicly yet.</p>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="../scroll-fade.js?v=1"></script>
+</body>
+</html>
