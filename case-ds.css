@@ -232,3 +232,10 @@ body { background: var(--bg); color: var(--ink); }
    so white screens separate from the page without a heavy block of grey */
 .figure--panel { border-radius: 16px; }
 
+/* Interview findings as ratios ("6/8 participants…") */
+.ratios { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px; }
+.ratio { display: flex; align-items: baseline; gap: 16px; }
+.ratio__value { margin: 0; flex: none; min-width: 1.75em; font-size: 44px; font-weight: 500; line-height: 1; letter-spacing: -0.02em; color: var(--ink); }
+.ratio__value span { font-size: 24px; color: var(--muted); }
+.ratio .body { margin: 0; }
+@media (max-width: 720px) { .ratios { grid-template-columns: 1fr; gap: 24px; } .ratio__value { font-size: 36px; } }
