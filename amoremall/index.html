@@ -17,18 +17,17 @@
   <link rel="stylesheet" href="styles.css?v=1">
   <link rel="stylesheet" href="../case-ds.css?v=46">
   <style>
-    /* What's next: centred note over a soft, blurred brand-colour glow */
+    /* What's next: centred, larger text with a soft blurred glow behind it (no box) */
     .next-note {
       position: relative; isolation: isolate; overflow: hidden;
       display: flex; flex-direction: column; align-items: center; gap: 16px;
-      padding: 96px 48px; border-radius: 24px; text-align: center;
-      background: #fcfcfe; border: 1px solid var(--panel-line, #e2e2e2);
+      padding: 96px 48px; text-align: center; overflow: visible;
     }
     .next-note::before {
-      content: ""; position: absolute; inset: -30%; z-index: -1;
+      content: ""; position: absolute; inset: 0 10%; z-index: -1;
       background:
-        radial-gradient(closest-side at 30% 45%, rgba(217, 65, 159, .16), transparent),
-        radial-gradient(closest-side at 70% 55%, rgba(59, 79, 184, .16), transparent),
+        radial-gradient(closest-side at 30% 45%, rgba(217, 65, 159, .12), transparent),
+        radial-gradient(closest-side at 70% 55%, rgba(59, 79, 184, .12), transparent),
         radial-gradient(closest-side at 50% 30%, rgba(116, 72, 207, .10), transparent);
       filter: blur(40px);
     }
@@ -111,8 +110,8 @@
         <section class="section section--final" aria-labelledby="next-title">
           <div class="next-note">
             <p class="label">What’s next</p>
-            <h2 class="next-note__title" id="next-title">My proposal is now being developed as AMORE CHAT</h2>
-            <p class="body">AMORE CHAT and a new version of AMOREMALL are currently in development, so that’s all I can share for now. I’m happy to talk more about the process, so feel free to <a href="../about.html">get in touch</a>!</p>
+            <h2 class="next-note__title" id="next-title">Sorry, that’s all I can share for now!</h2>
+            <p class="body">My proposal is now being developed as AMORE CHAT, along with a new version of AMOREMALL. I’m happy to talk more about the process, so feel free to <a href="../about.html">get in touch</a>!</p>
           </div>
         </section>
       </div>
