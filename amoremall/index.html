@@ -17,9 +17,24 @@
   <link rel="stylesheet" href="styles.css?v=1">
   <link rel="stylesheet" href="../case-ds.css?v=46">
   <style>
-    /* NDA notice: plain text under the cover */
-    .nda { display: flex; flex-direction: column; gap: 16px; max-width: calc(var(--content-width) * 2 / 3); }
-    .nda + .nda { margin-top: 48px; }
+    /* What's next: centred note over a soft, blurred brand-colour glow */
+    .next-note {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+      padding: 96px 48px; border-radius: 24px; text-align: center;
+      background: #fcfcfe; border: 1px solid var(--panel-line, #e2e2e2);
+    }
+    .next-note::before {
+      content: ""; position: absolute; inset: -30%; z-index: -1;
+      background:
+        radial-gradient(closest-side at 30% 45%, rgba(217, 65, 159, .16), transparent),
+        radial-gradient(closest-side at 70% 55%, rgba(59, 79, 184, .16), transparent),
+        radial-gradient(closest-side at 50% 30%, rgba(116, 72, 207, .10), transparent);
+      filter: blur(40px);
+    }
+    .next-note__title { margin: 0; max-width: 760px; font-size: 32px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; color: var(--ink, #161616); }
+    .next-note .body { margin: 0; max-width: 620px; }
+    @media (max-width: 720px) { .next-note { padding: 56px 24px; } .next-note__title { font-size: 24px; } }
   </style>
   <script>
     // Scale the 1920px design to the window width, same as the other case studies.
@@ -62,26 +77,42 @@
     <div class="layout">
       <div aria-hidden="true"></div>
       <div class="content">
-        <section class="section section--final" aria-labelledby="project-title">
-          <p class="divider" role="heading" aria-level="2"><span>Project</span></p>
-          <div class="nda">
+        <section id="overview" class="section">
+          <p class="divider" role="heading" aria-level="2"><span>Overview</span></p>
+          <div class="subsection">
             <div class="intro intro--flush">
-              <p class="label">The challenge</p>
-              <h2 class="heading" id="project-title">Growing AMOREPACIFIC’s brands with younger, global shoppers</h2>
+              <p class="label">Problem</p>
+              <h2 class="heading">AMOREPACIFIC’s brands are less familiar to younger shoppers abroad</h2>
             </div>
-            <p class="body">AMOREPACIFIC’s brands are well known in Korea, but less familiar to younger shoppers abroad, especially in the US. My task was to propose a way to increase sales and brand recognition for AMOREPACIFIC’s brands and products in global markets.</p>
+            <p class="body lede">AMOREPACIFIC’s brands are well known in Korea, but less familiar to younger shoppers abroad, especially in the US. My task was to propose a way to increase sales and brand recognition for AMOREPACIFIC’s brands and products in global markets.</p>
           </div>
-          <div class="nda">
-            <p class="label">My role</p>
-            <p class="body">As the UI/UX designer on the project, I drew on my product design background to research how younger US shoppers find and choose beauty products online. I turned those findings into a proposal for AMOREMALL and AMORE CHAT.</p>
+
+          <div class="subsection">
+            <div class="intro intro--flush">
+              <p class="label">Solution</p>
+              <h2 class="heading">A proposal for AMOREMALL and AMORE CHAT</h2>
+            </div>
+            <p class="body lede">I researched how younger US shoppers find and choose beauty products online, and turned those findings into a proposal for AMOREMALL and its AI beauty chatbot, AMORE CHAT.</p>
+            <div class="cards">
+              <article class="card">
+                <p class="number">My role</p>
+                <h3 class="subheading">UI/UX designer</h3>
+                <p class="body">I drew on my product design background to research how younger US shoppers discover and choose beauty products, and turned what I found into the proposal.</p>
+              </article>
+              <article class="card">
+                <p class="number">AMORE CHAT</p>
+                <h3 class="subheading">An AI beauty chatbot</h3>
+                <p class="body">AMORE CHAT gives customers personalised beauty consultations on AMOREMALL. It recommends products, compares items, summarises reviews and tracks orders, using generative AI and customer data.</p>
+              </article>
+            </div>
           </div>
-          <div class="nda">
-            <p class="label">AMORE CHAT</p>
-            <p class="body">AMORE CHAT is an AI beauty chatbot on AMOREMALL that gives customers personalised beauty consultations. It recommends products, compares items, summarises reviews and tracks orders, using generative AI and customer data.</p>
-          </div>
-          <div class="nda">
+        </section>
+
+        <section class="section section--final" aria-labelledby="next-title">
+          <div class="next-note">
             <p class="label">What’s next</p>
-            <p class="body">A new version of AMOREMALL and AMORE CHAT is currently in development, so that’s all I can share for now. I’m happy to talk more about the process, so feel free to <a href="mailto:sy3@andrew.cmu.edu">get in touch</a>!</p>
+            <h2 class="next-note__title" id="next-title">A new version of AMOREMALL and AMORE CHAT is currently in development</h2>
+            <p class="body">That’s all I can share for now, but I’m happy to talk more about the process, so feel free to <a href="../about.html">get in touch</a>!</p>
           </div>
         </section>
       </div>
