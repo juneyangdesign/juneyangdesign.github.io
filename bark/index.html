@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../ds.css?v=20">
-  <link rel="stylesheet" href="styles.css?v=5o">
+  <link rel="stylesheet" href="styles.css?v=5p">
   <link rel="stylesheet" href="../case-ds.css?v=47">
   <script>
     // Scale the 1920px design to the window width, same as the skyn page.
@@ -227,9 +227,10 @@
           <p class="divider" role="heading" aria-level="2"><span>Process</span></p>
           <div class="subsection">
             <div class="intro intro--flush">
-              <h2 class="heading">Testing the initial prototype</h2>
+              <p class="label">Initial prototype</p>
+              <h2 class="heading">Testing with CMU students</h2>
             </div>
-            <p class="body lede">My initial prototype followed the layout of familiar AI chat tools. Through a review with the ScottyLabs team and user testing, I identified three key areas for improvement.</p>
+            <p class="body lede">My initial prototype followed the layout of familiar AI chat tools. Through a review with the ScottyLabs team and user testing, I found three main problems.</p>
             <dl class="facts">
               <div><dt>Sample</dt><dd>5 CMU students</dd></div>
               <div><dt>Testing period</dt><dd>1 week</dd></div>
@@ -289,37 +290,18 @@
             </div>
           </div>
 
-          <div class="subsection subsection--continue">
-            <h3 class="subheading">What didn’t work in the initial prototype:</h3>
-            <div class="issues">
-              <article class="card issue">
-                <svg class="issue__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>
-                <div class="issue__text">
-                  <h3 class="subheading">Looked like any other chatbot</h3>
-                  <p class="body">The interface looked like a generic chatbot and didn’t reflect the ScottyLabs brand system.</p>
-                </div>
-              </article>
-              <article class="card issue">
-                <svg class="issue__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>
-                <div class="issue__text">
-                  <h3 class="subheading">Directions were hard to follow</h3>
-                  <p class="body">Text steps like “find your way toward the path” were vague, and the map was only a static preview.</p>
-                </div>
-              </article>
-              <article class="card issue">
-                <svg class="issue__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>
-                <div class="issue__text">
-                  <h3 class="subheading">Hard to get back to answers</h3>
-                  <p class="body">There was no way to save useful answers to easily return to them later.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-
           <div class="subsection">
             <div class="intro intro--flush">
-              <p class="label">Changes in v1</p>
-              <h2 class="heading">Making Bark feel built for CMU</h2>
+              <p class="label">v1</p>
+              <h2 class="heading">Three changes based on testing</h2>
+            </div>
+            <p class="body lede">Each change addresses one of the problems above.</p>
+          </div>
+
+          <div class="subsection subsection--continue">
+            <div class="intro intro--flush intro--step">
+              <p class="number">01</p>
+              <h3 class="subheading">Making Bark feel built for CMU</h3>
             </div>
             <p class="body lede">For v1, I rebuilt the interface with <strong>ScottyLabs’ components and colors</strong>. Students sign in with their <strong>CMU account</strong>, and Bark greets them by name.</p>
             <figure class="annot annot--left">
@@ -330,8 +312,9 @@
           </div>
 
           <div class="subsection">
-            <div class="intro intro--flush">
-              <h2 class="heading">Showing live campus info in the chat</h2>
+            <div class="intro intro--flush intro--step">
+              <p class="number">02</p>
+              <h3 class="subheading">Showing live campus info in the chat</h3>
             </div>
             <p class="body lede">Instead of long text answers, Bark now pulls live information from <strong>ScottyLabs tools</strong> like CMU&nbsp;Maps, CMUEats and CMU&nbsp;Courses. For directions, the vague text steps became an interactive CMU&nbsp;Maps route right in the chat.</p>
             <div class="duo duo--arrow">
@@ -349,8 +332,9 @@
           </div>
 
           <div class="subsection">
-            <div class="intro intro--flush">
-              <h2 class="heading">Making past answers easy to find again</h2>
+            <div class="intro intro--flush intro--step">
+              <p class="number">03</p>
+              <h3 class="subheading">Making past answers easy to find again</h3>
             </div>
             <p class="body lede">Students can now <strong>star</strong> a chat to keep it at the top of the sidebar, and Bark <strong>saves useful details to memory</strong> for later chats.</p>
             <figure class="annot">

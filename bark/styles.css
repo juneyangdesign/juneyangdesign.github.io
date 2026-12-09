@@ -139,6 +139,7 @@ a { color: inherit; text-decoration: none; }
 .intro--stacked { padding-bottom: 0; }
 /* standalone statement centered in the column */
 .intro--center { align-items: center; text-align: center; }
+.intro--step { gap: 6px; }   /* number sits close to its change heading */
 .intro--stacked > .heading { margin-bottom: 20px; }
 
 .row {
