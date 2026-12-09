@@ -250,6 +250,7 @@ a { color: inherit; text-decoration: none; }
 .feature__intro { display: flex; flex-direction: column; gap: 8px; padding-bottom: 40px; }
 .feature__intro .subheading { margin-bottom: 32px; }
 .feature__body { display: flex; flex-direction: column; gap: 20px; }
+.feature__intro .subheading + .feature__body { margin-top: 6px; }   /* breathing room now that the tagline is gone */
 
 /* Information architecture map: root, five nav tabs, screen trees below */
 .ia {
